@@ -1,0 +1,9 @@
+<svg version="1.1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="80" height="80">
+  <g fill="none" stroke="black" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">
+    <!-- speech bubble with a tail -->
+    <path d="M14 12 H66 Q72 12 72 18 V50 Q72 56 66 56 H38 L22 70 V56 H14 Q8 56 8 50 V18 Q8 12 14 12 Z"/>
+    <!-- question mark -->
+    <path d="M32 27 Q32 19 40 19 Q48 19 48 26 Q48 31 43 33 Q40 35 40 39" stroke-width="4"/>
+    <path d="M40 46 L40 46.5" stroke-width="5"/>
+  </g>
+</svg>
